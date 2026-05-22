@@ -1,0 +1,374 @@
+$date
+   Thu May  7 12:31:52 2026
+$end
+
+$version
+  2025.2
+  $dumpfile ("Risc_V_Top.vcd") 
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module Risc_V_Top_tb $end
+$var reg 1 ! clk $end
+$var reg 1 " rst $end
+$scope module uut $end
+$var wire 1 # clk $end
+$var wire 1 $ rst $end
+$var wire 32 % PC_Top [31:0] $end
+$var wire 32 & RD_Instr [31:0] $end
+$var wire 32 ' RD1_Top [31:0] $end
+$var wire 32 ( RD2_Top [31:0] $end
+$var wire 32 ) Imm_Ext_Top [31:0] $end
+$var wire 32 * ALUResult [31:0] $end
+$var wire 32 + ReadData [31:0] $end
+$var wire 32 , PCPlus4 [31:0] $end
+$var wire 1 - RegWrite $end
+$var wire 1 . MemWrite_Top $end
+$var wire 1 / ALUSrc_Top $end
+$var wire 1 0 ResultSrc_Top $end
+$var wire 1 1 branch_Top $end
+$var wire 3 2 ALUControl_Top [2:0] $end
+$var wire 2 3 ImmSrc_Top [1:0] $end
+$var wire 32 4 RD3_Top [31:0] $end
+$var wire 32 5 LAC_Result [31:0] $end
+$var wire 32 6 ALU_Final [31:0] $end
+$var wire 32 7 ALU_B_Input [31:0] $end
+$scope module PC $end
+$var wire 32 , PC_NEXT [31:0] $end
+$var wire 1 $ rst $end
+$var wire 1 # clk $end
+$var reg 32 8 PC [31:0] $end
+$upscope $end
+$scope module Instruction_Memory $end
+$var wire 32 % A [31:0] $end
+$var wire 1 $ rst $end
+$var wire 32 & RD [31:0] $end
+$var integer 32 9 idx [31:0] $end
+$upscope $end
+$scope module Register_file $end
+$var wire 5 : A1 [19:15] $end
+$var wire 5 ; A2 [24:20] $end
+$var wire 5 < A3 [11:7] $end
+$var wire 1 # clk $end
+$var wire 1 $ rst $end
+$var wire 1 - WE3 $end
+$var wire 32 + WD3 [31:0] $end
+$var wire 32 ' RD1 [31:0] $end
+$var wire 32 ( RD2 [31:0] $end
+$var wire 32 4 RD3 [31:0] $end
+$var integer 32 = i [31:0] $end
+$upscope $end
+$scope module Sign_Extend $end
+$var wire 32 & In [31:0] $end
+$var wire 1 > ImmSrc $end
+$var wire 32 ) Imm_Ext [31:0] $end
+$upscope $end
+$scope module ALU $end
+$var wire 32 ' A [31:0] $end
+$var wire 32 7 B [31:0] $end
+$var wire 3 2 ALUControl [2:0] $end
+$var wire 32 * Result [31:0] $end
+$var wire 1 ? Z $end
+$var wire 1 @ N $end
+$var wire 1 A V $end
+$var wire 1 B C $end
+$var wire 32 4 ACC [31:0] $end
+$var wire 32 C a_and_b [31:0] $end
+$var wire 32 D a_or_b [31:0] $end
+$var wire 32 E not_b [31:0] $end
+$var wire 32 F mux_1 [31:0] $end
+$var wire 32 G sum [31:0] $end
+$var wire 32 H mux_2 [31:0] $end
+$var wire 32 I slt [31:0] $end
+$var wire 1 J cout $end
+$var reg 32 K ln_result_A [31:0] $end
+$var reg 32 L ln_result_B [31:0] $end
+$var reg 32 M Result_reg [31:0] $end
+$var wire 32 5 LAC_Result [31:0] $end
+$scope task ln_fixed $end
+$upscope $end
+$upscope $end
+$scope module Control_Unit_Top $end
+$var wire 7 N op [6:0] $end
+$var wire 7 N funct7 [6:0] $end
+$var wire 3 O funct3 [14:12] $end
+$var wire 1 - RegWrite $end
+$var wire 1 / ALUSrc $end
+$var wire 1 . MemWrite $end
+$var wire 1 0 ResultSrc $end
+$var wire 1 1 branch $end
+$var wire 2 3 ImmSrc [1:0] $end
+$var wire 3 2 ALUControl [2:0] $end
+$var wire 2 P ALUOp [1:0] $end
+$scope module main_decoder $end
+$var wire 1 Q zero $end
+$var wire 7 N op [6:0] $end
+$var wire 1 - RegWrite $end
+$var wire 1 . MemWrite $end
+$var wire 1 0 ResultSrc $end
+$var wire 1 / ALUSrc $end
+$var wire 1 R PCSrc $end
+$var wire 2 3 ImmSrc [1:0] $end
+$var wire 2 P ALUOp [1:0] $end
+$var wire 1 1 branch $end
+$upscope $end
+$scope module Alu_decoder $end
+$var wire 2 P ALUOp [1:0] $end
+$var wire 7 N op [6:0] $end
+$var wire 7 N funct7 [6:0] $end
+$var wire 3 O funct3 [14:12] $end
+$var wire 3 2 ALUControl [2:0] $end
+$var wire 2 S concatenation [1:0] $end
+$upscope $end
+$upscope $end
+$scope module Data_Memory $end
+$var wire 32 6 A [31:0] $end
+$var wire 32 ( WD [31:0] $end
+$var wire 1 # clk $end
+$var wire 1 . WE $end
+$var wire 1 $ rst $end
+$var wire 32 + RD [31:0] $end
+$var integer 32 T idx [31:0] $end
+$upscope $end
+$scope module PC_Adder $end
+$var wire 32 % a [31:0] $end
+$var wire 32 U b [31:0] $end
+$var wire 32 , c [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+0!
+0"
+0#
+0$
+bx %
+b0 &
+b0 '
+b0 (
+b0 )
+b0 *
+b0 +
+bx ,
+0-
+0.
+0/
+00
+01
+b0 2
+b0 3
+b0 4
+b0 5
+b0 6
+b0 7
+bx 8
+bx 9
+b0 :
+b0 ;
+b0 <
+bx =
+0>
+1?
+0@
+0A
+0B
+b0 C
+b0 D
+b11111111111111111111111111111111 E
+b0 F
+b0 G
+bz H
+b0 I
+0J
+bx K
+bx L
+b0 M
+b0 N
+b0 O
+b0 P
+zQ
+0R
+b0 S
+bx T
+b100 U
+$end
+
+#50000
+1!
+1#
+b0 %
+b100 ,
+b0 8
+
+#100000
+0!
+1"
+0#
+1$
+b101001001100000010110011 &
+b111101000010010000000 '
+b1011011100011011000000 (
+b1010 )
+bx +
+1-
+b110 2
+bx 4
+b110110101011100001100 5
+b110110101011100001100 6
+b1011011100011011000000 7
+b1001 :
+b1010 ;
+b1 <
+b11001000010010000000 C
+b1111111100011011000000 D
+b11111111110100100011100100111111 E
+b1011011100011011000000 F
+b10011000100101101000000 G
+b10101001001110011011 K
+b100001100001101110001 L
+b110110101011100001100 M
+b110011 N
+b100 O
+b10 P
+b11 S
+
+#150000
+1!
+1#
+b100 %
+bx &
+bx '
+bx (
+bx )
+bx *
+b1000 ,
+x-
+x.
+x/
+x0
+x1
+bx 2
+bx 3
+b0 5
+bx 6
+bx 7
+b100 8
+bx :
+bx ;
+bx <
+x>
+x?
+x@
+xA
+xB
+bx C
+bx D
+bx E
+bx F
+bx G
+b0x I
+xJ
+b0 M
+bx N
+bx O
+bx P
+xR
+bx S
+
+#200000
+0!
+0#
+
+#250000
+1!
+1#
+b1000 %
+b1100 ,
+b1000 8
+
+#300000
+0!
+0#
+
+#350000
+1!
+1#
+b1100 %
+b10000 ,
+b1100 8
+
+#400000
+0!
+0#
+
+#450000
+1!
+1#
+b10000 %
+b10100 ,
+b10000 8
+
+#500000
+0!
+0#
+
+#550000
+1!
+1#
+b10100 %
+b11000 ,
+b10100 8
+
+#600000
+0!
+0#
+
+#650000
+1!
+1#
+b11000 %
+b11100 ,
+b11000 8
+
+#700000
+0!
+0#
+
+#750000
+1!
+1#
+b11100 %
+b100000 ,
+b11100 8
+
+#800000
+0!
+0#
+
+#850000
+1!
+1#
+b100000 %
+b100100 ,
+b100000 8
+
+#900000
+0!
+0#
+
+#950000
+1!
+1#
+b100100 %
+b101000 ,
+b100100 8
+
+#1000000
+0!
+0#

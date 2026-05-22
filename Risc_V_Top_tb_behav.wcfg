@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="Risc_V_Top_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="Risc_V_Top_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="562.751 ns"></ZoomEndTime>
+      <Cursor1Time time="133.597 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="141"></NameColumnWidth>
+      <ValueColumnWidth column_width="136"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="31" />
+   <wvobject fp_name="/Risc_V_Top_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/PC_Top" type="array">
+      <obj_property name="ElementShortName">PC_Top[31:0]</obj_property>
+      <obj_property name="ObjectShortName">PC_Top[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/PCPlus4" type="array">
+      <obj_property name="ElementShortName">PCPlus4[31:0]</obj_property>
+      <obj_property name="ObjectShortName">PCPlus4[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/Instruction_Memory/A" type="array">
+      <obj_property name="ElementShortName">A[31:0]</obj_property>
+      <obj_property name="ObjectShortName">A[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/Instruction_Memory/RD" type="array">
+      <obj_property name="ElementShortName">RD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RD[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/PC_Adder/a" type="array">
+      <obj_property name="ElementShortName">a[31:0]</obj_property>
+      <obj_property name="ObjectShortName">a[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/PC_Adder/b" type="array">
+      <obj_property name="ElementShortName">b[31:0]</obj_property>
+      <obj_property name="ObjectShortName">b[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/PC_Adder/c" type="array">
+      <obj_property name="ElementShortName">c[31:0]</obj_property>
+      <obj_property name="ObjectShortName">c[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/Sign_Extend/In" type="array">
+      <obj_property name="ElementShortName">In[31:0]</obj_property>
+      <obj_property name="ObjectShortName">In[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/Sign_Extend/Imm_Ext" type="array">
+      <obj_property name="ElementShortName">Imm_Ext[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Imm_Ext[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/Register_file/A1" type="array">
+      <obj_property name="ElementShortName">A1[4:0]</obj_property>
+      <obj_property name="ObjectShortName">A1[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/Register_file/A2" type="array">
+      <obj_property name="ElementShortName">A2[4:0]</obj_property>
+      <obj_property name="ObjectShortName">A2[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/Register_file/A3" type="array">
+      <obj_property name="ElementShortName">A3[4:0]</obj_property>
+      <obj_property name="ObjectShortName">A3[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/RD1_Top" type="array">
+      <obj_property name="ElementShortName">RD1_Top[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RD1_Top[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/RD2_Top" type="array">
+      <obj_property name="ElementShortName">RD2_Top[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RD2_Top[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/Register_file/WE3" type="logic">
+      <obj_property name="ElementShortName">WE3</obj_property>
+      <obj_property name="ObjectShortName">WE3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/Register_file/WD3" type="array">
+      <obj_property name="ElementShortName">WD3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">WD3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/ALU/A" type="array">
+      <obj_property name="ElementShortName">A[31:0]</obj_property>
+      <obj_property name="ObjectShortName">A[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/ALU/B" type="array">
+      <obj_property name="ElementShortName">B[31:0]</obj_property>
+      <obj_property name="ObjectShortName">B[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/ALU/ALUControl" type="array">
+      <obj_property name="ElementShortName">ALUControl[2:0]</obj_property>
+      <obj_property name="ObjectShortName">ALUControl[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/ALU/Result" type="array">
+      <obj_property name="ElementShortName">Result[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Result[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/Control_Unit_Top/op" type="array">
+      <obj_property name="ElementShortName">op[6:0]</obj_property>
+      <obj_property name="ObjectShortName">op[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/Control_Unit_Top/funct3" type="array">
+      <obj_property name="ElementShortName">funct3[2:0]</obj_property>
+      <obj_property name="ObjectShortName">funct3[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/Control_Unit_Top/ALUControl" type="array">
+      <obj_property name="ElementShortName">ALUControl[2:0]</obj_property>
+      <obj_property name="ObjectShortName">ALUControl[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/Control_Unit_Top/RegWrite" type="logic">
+      <obj_property name="ElementShortName">RegWrite</obj_property>
+      <obj_property name="ObjectShortName">RegWrite</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/Data_Memory/A" type="array">
+      <obj_property name="ElementShortName">A[31:0]</obj_property>
+      <obj_property name="ObjectShortName">A[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/Data_Memory/RD" type="array">
+      <obj_property name="ElementShortName">RD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RD[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/ALU/ln_result_A" type="array">
+      <obj_property name="ElementShortName">ln_result_A[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ln_result_A[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/ALU/ln_result_B" type="array">
+      <obj_property name="ElementShortName">ln_result_B[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ln_result_B[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Risc_V_Top_tb/uut/ALU/LAC_Result" type="array">
+      <obj_property name="ElementShortName">LAC_Result[31:0]</obj_property>
+      <obj_property name="ObjectShortName">LAC_Result[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+</wave_config>
